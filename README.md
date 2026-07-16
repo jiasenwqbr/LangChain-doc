@@ -13,4 +13,26 @@ conda init
 conda activate langchain1.2
 #验证python版本
 (langchain1.2) C:\Users\shkstart>python -V
+
+#或 调用：python --version
+```
+
+下载langchain安装包
+
+```
+# 安装指定版本
+pip install langchain==1.2.12
+#安装最新版（不推荐）：pip install langchain
+# 使用指定源：国内镜像加速 （解决下载慢） -i：指定镜像源
+pip install langchain==1.2.12 -i https://pypi.tuna.tsinghua.edu.cn/simple
+# 从旧版本升级到新版本
+pip install --upgrade langchain
+#或者 pip install -U langchain==1.2.12
+# 卸载包
+pip uninstall langchain
+
+# 查看已安装包
+pip list
+
+
 ```
